@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vamsi AI Investigation</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<div class="logo">
+🤖 Vamsi AI
+</div>
+
+<button id="themeBtn">
+🌙
+</button>
+
+</nav>
+
+
+
+<section class="hero">
+
+
+<div class="glass hero-card">
+
+
+<div class="ai-circle">
+🤖
+</div>
+
+
+<h1>
+Welcome,
+<span>Vamsi ❤️</span>
+</h1>
+
+
+<p>
+
+A highly advanced AI system has selected you for a confidential brother analysis.
+
+Prepare yourself.
+
+</p>
+
+
+<button class="primary-btn" onclick="startInvestigation()">
+
+Start AI Scan 🚀
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section id="loadingSection" class="hidden">
+
+<div class="glass box">
+
+
+<h2>
+Initializing Vamsi AI Scanner
+</h2>
+
+
+<div class="loader"></div>
+
+
+<h3 id="loadingText">
+
+Connecting...
+
+</h3>
+
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="scannerSection" class="hidden">
+
+
+<div class="glass box">
+
+
+<div class="scanner">
+
+<div class="scanner-line"></div>
+
+</div>
+
+
+
+<h1>
+Identity Verified ✅
+</h1>
+
+
+<h2>
+Vamsi
+</h2>
+
+
+<p>
+Status:
+</p>
+
+
+<h3>
+Extremely Good Brother
+<br>
+(But suspiciously annoying sometimes 😈)
+</h3>
+
+
+
+<button class="primary-btn" onclick="showAnalysis()">
+
+Open Report
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="analysisSection" class="hidden">
+
+
+<h1 class="title">
+
+Vamsi Personality Report 🧠
+
+</h1>
+
+
+
+<div class="cards">
+
+
+
+<div class="glass card">
+
+<h2>
+Selective Hearing 👂
+</h2>
+
+<div class="bar">
+
+<div class="fill" style="width:98%">
+98%
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="glass card">
+
+<h2>
+Winning Arguments ⚔️
+</h2>
+
+
+<div class="bar">
+
+<div class="fill" style="width:100%">
+100%
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="glass card">
+
+<h2>
+Random Advice Generator 💬
+</h2>
+
+
+<div class="bar">
+
+<div class="fill" style="width:97%">
+97%
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="glass card">
+
+<h2>
+Pretending Innocent 😇
+</h2>
+
+
+<div class="bar">
+
+<div class="fill" style="width:96%">
+96%
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="glass card">
+
+<h2>
+Sibling Annoyance Skill 😈
+</h2>
+
+
+<div class="bar">
+
+<div class="fill" style="width:100%">
+100%
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<button class="primary-btn" onclick="showSecrets()">
+
+Open Secret Files 🔐
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="secretSection" class="hidden">
+
+
+<div class="glass box">
+
+
+<h1>
+🔐 Vamsi Classified Files
+</h1>
+
+
+
+<button class="file" onclick="openFile(1)">
+📁 Why Vamsi Is Annoying
+</button>
+
+
+<button class="file" onclick="openFile(2)">
+📁 Hidden Talents
+</button>
+
+
+<button class="file" onclick="openFile(3)">
+📁 Sister Complaints
+</button>
+
+
+
+<h2 id="fileResult">
+
+Click a file...
+
+</h2>
+
+
+
+
+<button class="primary-btn" onclick="showRoast()">
+
+Generate AI Roast 😂
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section id="roastSection" class="hidden">
+
+
+<div class="glass box">
+
+
+<h1>
+😂 AI Roast Generator
+</h1>
+
+
+
+<h2 id="roastText">
+
+Ready...
+
+</h2>
+
+
+
+<button class="primary-btn" onclick="newRoast()">
+
+Generate Another
+
+</button>
+
+
+
+<button class="primary-btn" onclick="showMarriage()">
+
+Continue 🔮
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="marriageSection" class="hidden">
+
+
+<div class="glass box">
+
+
+<h1>
+💍 Marriage Probability
+</h1>
+
+
+<div class="heart">
+
+❤️
+
+</div>
+
+
+<h2 id="percentage">
+
+Calculating...
+
+</h2>
+
+
+
+<p id="marriageResult">
+
+</p>
+
+
+
+<button class="primary-btn" onclick="showFinal()">
+
+See Final Result
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="finalSection" class="hidden">
+
+
+<div class="glass box">
+
+
+<h1>
+
+🏆 Official Certificate
+
+</h1>
+
+
+<h2>
+
+Presented To
+
+</h2>
+
+
+<h1>
+
+VAMSI ❤️
+
+</h1>
+
+
+
+<p>
+
+For achieving:
+
+</p>
+
+
+<h2>
+
+"The Most Reliable Yet Annoying Brother Award"
+
+</h2>
+
+
+<p>
+
+AI conclusion:
+
+Great brother detected.
+
+Minor irritation detected.
+
+Love level:
+
+100%
+
+</p>
+
+
+
+<button class="primary-btn" onclick="confettiBlast()">
+
+Celebrate 🎉
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
